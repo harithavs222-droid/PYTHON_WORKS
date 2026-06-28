@@ -1,0 +1,8 @@
+text="pythonprogramming"
+
+position=text.index("g")
+position=text.index("p")
+print(position)
+
+position=text.find("java")
+print(position)
