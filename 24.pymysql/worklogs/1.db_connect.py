@@ -25,7 +25,7 @@ print(rows)
 
 
 
-query="insert into work_logs(batch,topic,trainer)values(%s,%s,%s,)"
+query="insert into work_logs(batch,topic,trainer)values(%s,%s,%s)"
 values=("pydjango april","python-mysql","sajay")
 
 cursor.execute(query,values)
